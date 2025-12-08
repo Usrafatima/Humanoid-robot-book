@@ -4,7 +4,7 @@ import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
-import ChatWidget from "../components/ChatWidget";
+
 
 import styles from './index.module.css';
 
@@ -99,8 +99,7 @@ export default function Home(): React.ReactNode {
         <FeaturesSection />
       </main>
 
-      {/* Floating AI Agent ChatWidget */}
-      <ChatWidget />
+     
       
     </Layout>
   );
